@@ -1,0 +1,16 @@
+tipo;identificador;nombre;apellido;telefono;email;calle;numero;ciudad;region;dato1;dato2;dato3;dato4;dato5
+PERSONA;12.345.678-9;Ana;Muñoz;+56912345678;ana.munoz@email.com;Av. Frutillar;123;Llanquihue;Los Lagos;;;;
+EMPLEADO;15.678.901-2;Carlos;Soto;+56987654321;carlos.soto@llanquihuetour.cl;Calle Puerto Montt;456;Puerto Montt;Los Lagos;Coordinador de Operaciones;850000;2018-03-15;;
+CLIENTE;18.901.234-5;María;González;+56911223344;maria.gonzalez@gmail.com;Los Colonos;789;Puerto Varas;Los Lagos;Chilena;Nacional;2;;
+GUIA;14.567.890-1;Pedro;Vera;+56966778899;pedro.vera@llanquihuetour.cl;Calle Los Volcanes;22;Llanquihue;Los Lagos;920000;2015-07-01;Español, Inglés, Alemán;Turismo lacustre y gastronómico;9
+CLIENTE;PASSP-DE-4521;Hans;Müller;+4930123456;hans.muller@email.de;Hauptstraße;10;Berlín;Alemania;Alemana;Internacional;1;;
+PERSONA;16.234.567-8;Camila;Rojas;+56900001000;persona1@example.com;Los Arrayanes;100;Puerto Varas;Los Lagos;;;;;
+PERSONA;17.345.678-1;Felipe;Castro;+56900001001;persona2@example.com;Los Arrayanes;101;Frutillar;Los Lagos;;;;;
+EMPLEADO;13.456.789-2;Daniela;Silva;+56900001002;persona3@example.com;Los Arrayanes;102;Puerto Montt;Los Lagos;Administradora;950000;2020-04-12;;
+EMPLEADO;15.234.567-3;Matías;Contreras;+56900001003;persona4@example.com;Los Arrayanes;103;Llanquihue;Los Lagos;Encargado de reservas;780000;2022-06-01;;
+CLIENTE;19.345.678-4;Valentina;Morales;+56900001004;persona5@example.com;Los Arrayanes;104;Puerto Varas;Los Lagos;Chilena;Nacional;3;;
+CLIENTE;PASSP-AR-1025;Lucía;Fernández;+56900001005;persona6@example.com;Los Arrayanes;105;Bariloche;Argentina;Argentina;Internacional;2;;
+CLIENTE;PASSP-BR-2036;Rafael;Oliveira;+56900001006;persona7@example.com;Los Arrayanes;106;São Paulo;Brasil;Brasileña;Internacional;1;;
+GUIA;16.789.012-5;Diego;Torres;+56900001007;persona8@example.com;Los Arrayanes;107;Puerto Varas;Los Lagos;850000;2021-03-15;Español, Inglés;Turismo aventura;5
+GUIA;17.890.123-6;Sofía;Herrera;+56900001008;persona9@example.com;Los Arrayanes;108;Frutillar;Los Lagos;880000;2019-08-10;Español, Portugués;Turismo cultural;7
+GUIA;18.234.567-7;Andrés;Navarro;+56900001009;persona10@example.com;Los Arrayanes;109;Puerto Montt;Los Lagos;900000;2018-05-20;Español, Inglés;Excursiones lacustres;8
